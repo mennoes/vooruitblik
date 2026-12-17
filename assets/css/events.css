@@ -33,3 +33,19 @@ a.ev-ticket:focus-visible { outline:3px solid currentColor; outline-offset:3px }
 .ev-row .ev-after { margin-top:8px }
 .ev-row .ev-ticket { margin-top:12px; font-size:16px; padding:10px 18px; min-height:44px }
 @media(max-width:680px){ .ev-links .ev-ticket { width:100% } }
+
+.music-live {
+  display:grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  align-items:center; gap:clamp(20px,3vw,48px); margin:28px 0 36px;
+  padding:clamp(16px,2.4vw,36px); border-radius:var(--r-s);
+  background:var(--green); color:var(--paper); scroll-margin-top:160px;
+}
+.music-live > div > b, .music-live .music-downloads a { color:var(--yellow) }
+.music-live h3 { font:700 clamp(34px,4.2vw,64px)/1 var(--font-display); text-transform:uppercase; margin:12px 0 16px; color:var(--paper) }
+.music-live p { margin:0 0 16px; line-height:1.45; color:inherit }
+.music-live .ev-ticket, .ev-row .music-link { background:var(--yellow); color:var(--green) }
+.music-downloads { display:flex; flex-wrap:wrap; gap:8px 20px; margin-top:16px; font-size:15px; font-weight:700 }
+.music-downloads a, .ev-row .music-link { text-decoration:underline; text-underline-offset:3px }
+.ev-row .music-link { display:inline-block; padding:4px 8px; margin:6px 0; font-weight:700 }
+.ev-row .music-link:hover, .ev-row .music-link:focus-visible { background:var(--purple) }
+@media(max-width:800px){ .music-live { grid-template-columns:1fr } }
