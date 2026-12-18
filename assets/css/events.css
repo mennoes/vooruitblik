@@ -49,3 +49,15 @@ a.ev-ticket:focus-visible { outline:3px solid currentColor; outline-offset:3px }
 .ev-row .music-link { display:inline-block; padding:4px 8px; margin:6px 0; font-weight:700 }
 .ev-row .music-link:hover, .ev-row .music-link:focus-visible { background:var(--purple) }
 @media(max-width:800px){ .music-live { grid-template-columns:1fr } }
+
+.ev-row summary .ja-person, .ja-card { display:flex; align-items:center; gap:14px }
+.ev-row summary .ja-person img { width:76px; height:76px; border-radius:50%; flex:none; object-fit:cover }
+.events .ja-link { display:block; width:fit-content; color:var(--green); font-size:15px; font-weight:700; text-decoration:underline; text-underline-offset:3px; padding:6px 0 }
+.events .ja-link:hover { color:var(--green-bright) }
+.events .ja-person small, .ja-card small { display:block; font-size:13px }
+#nabeschouwers, .ja-card { scroll-margin-top:160px }
+#nabeschouwers { margin-top:36px }
+.ja-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr)); gap:28px; margin-top:20px }
+.ja-card img { width:40%; aspect-ratio:1; height:auto; object-fit:cover; flex:none }
+.ja-card h3, .ja-card p { margin:0 0 6px }
+@media(max-width:480px){ .ev-row summary .ja-person { align-items:flex-start; flex-direction:column; gap:6px } .ja-card { display:block } .ja-card img { width:100%; margin-bottom:12px } }
